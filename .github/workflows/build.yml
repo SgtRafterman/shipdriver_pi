@@ -65,3 +65,11 @@ jobs:
       - name: Build, upload and push metadata
         shell: cmd
         run: call ci\appveyor.bat
+
+      - name: Save plugin tarball for download
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: AisOutline-windows-${{ matrix.arch }}
+          path: build/*.tar.gz
+          if-no-files-found: warn
