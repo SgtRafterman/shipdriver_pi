@@ -36,7 +36,7 @@ set(PKG_VERSION 0.1.0) # Major.Minor.Patch
 set(PKG_PRERELEASE "")  # Empty, or a tag like 'beta'
 
 set(DISPLAY_NAME AisOutline)    # Dialogs, installer artifacts, ...
-set(PLUGIN_API_NAME "AIS Outline") # As of GetCommonName() in plugin API
+set(PLUGIN_API_NAME AisOutline) # As of GetCommonName() in plugin API
 set(PKG_SUMMARY "True-scale ship outlines for AIS targets")
 set(PKG_DESCRIPTION [=[
 Draws a ship-shaped outline in real size for every AIS target that

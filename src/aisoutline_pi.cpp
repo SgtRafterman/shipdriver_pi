@@ -61,7 +61,7 @@ int aisoutline_pi::GetAPIVersionMinor() { return 16; }
 int aisoutline_pi::GetPlugInVersionMajor() { return PLUGIN_VERSION_MAJOR; }
 int aisoutline_pi::GetPlugInVersionMinor() { return PLUGIN_VERSION_MINOR; }
 wxBitmap* aisoutline_pi::GetPlugInBitmap() { return m_bitmap; }
-wxString aisoutline_pi::GetCommonName() { return "AIS Outline"; }
+wxString aisoutline_pi::GetCommonName() { return "AisOutline"; }
 wxString aisoutline_pi::GetShortDescription() {
   return "True-scale ship outlines for AIS targets";
 }
