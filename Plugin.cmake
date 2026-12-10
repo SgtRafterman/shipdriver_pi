@@ -31,41 +31,30 @@ set(OCPN_RELEASE_REPO
 #
 # -------  Plugin setup --------
 #
-set(PKG_NAME ShipDriver_pi)
-set(PKG_VERSION 3.5.2) # Major.Minor.Patch
+set(PKG_NAME AisOutline_pi)
+set(PKG_VERSION 0.1.0) # Major.Minor.Patch
 set(PKG_PRERELEASE "")  # Empty, or a tag like 'beta'
 
-set(DISPLAY_NAME ShipDriver)    # Dialogs, installer artifacts, ...
-set(PLUGIN_API_NAME ShipDriver) # As of GetCommonName() in plugin API
-set(PKG_SUMMARY "Simulate ship movements")
+set(DISPLAY_NAME AisOutline)    # Dialogs, installer artifacts, ...
+set(PLUGIN_API_NAME "AIS Outline") # As of GetCommonName() in plugin API
+set(PKG_SUMMARY "True-scale ship outlines for AIS targets")
 set(PKG_DESCRIPTION [=[
-Simulates navigation of a vessel. Using the sail option and a current
-grib file for wind data, simulates how a sailing vessel might react in
-those conditions. Using 'Preferences' the simulator is able to record AIS
-data from itself. This can be replayed to simulate collision situations.
+Draws a ship-shaped outline in real size for every AIS target that
+reports its dimensions, and for own ship using dimensions from the own
+AIS transponder (!AIVDO). Outlines appear when zoomed in.
 ]=])
 
-set(PKG_AUTHOR "Mike Rossiter")
+set(PKG_AUTHOR "SgtRafterman")
 set(PKG_IS_OPEN_SOURCE "yes")
-set(PKG_HOMEPAGE https://github.com/Rasbats/shipdriver_pi)
-set(PKG_INFO_URL https://opencpn.org/OpenCPN/plugins/shipdriver.html)
+set(PKG_HOMEPAGE https://github.com/SgtRafterman/shipdriver_pi)
+set(PKG_INFO_URL https://github.com/SgtRafterman/shipdriver_pi)
 
 set(SRC
-    src/shipdriver_pi.h
-    src/shipdriver_pi.cpp
-    src/icons.h
-    src/icons.cpp
-    src/shipdriver_gui.h
-    src/shipdriver_gui.cpp
-    src/shipdriver_gui_impl.cpp
-    src/shipdriver_gui_impl.h
-    src/AisMaker.h
-    src/AisMaker.cpp
-    src/GribRecord.cpp
-    src/GribRecordSet.h
-    src/GribRecord.h
-    src/plug_utils.cpp
-    src/plug_utils.h
+    src/aisoutline_pi.h
+    src/aisoutline_pi.cpp
+    src/ais_static.h
+    src/ais_static.cpp
+    src/ship_outline.h
 )
 
 set(PKG_API_LIB api-18)  #  A dir in opencpn-libs/ e. g., api-17 or api-16
